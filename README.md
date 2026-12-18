@@ -1,4 +1,4 @@
-#Basic Audio Fix (BAFix)
+## Basic Audio Fix (BAFix) ##
 BAFix is an ASI plugin for GTA San Andreas that fixes an issue where game audio remains on the previous output device or goes silent after switching audio devices in Windows.
 
 It allows you to switch between headphones and speakers without restarting the game.
