@@ -32,7 +32,7 @@ static void logEvent(const char *msg, HRESULT code = 0)
     DWORD n = GetTempPathW(MAX_PATH, path);
     if (!n || n > MAX_PATH - 30)
         return;
-    wcscat_s(path, L"GTAAudioSwitch.log");
+    wcscat_s(path, L"TrinityAudioSwitch.log");
     HANDLE h = CreateFileW(path, FILE_APPEND_DATA, FILE_SHARE_READ | FILE_SHARE_WRITE, nullptr, OPEN_ALWAYS,
                            FILE_ATTRIBUTE_NORMAL, nullptr);
     if (h != INVALID_HANDLE_VALUE)
